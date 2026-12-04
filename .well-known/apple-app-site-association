@@ -1,1 +1,19 @@
-
+{
+    "appclips": {
+        "apps": [
+            "2NA68CP24P.com.thank-you-partner.calculator.Clip"
+        ]
+    },
+    "applinks": {
+        "details": [
+            {
+                "appID": "2NA68CP24P.com.thank-you-partner.calculator",
+                "components": [
+                    {
+                        "*": ""
+                    }
+                ]
+            }
+        ]
+    }
+}
