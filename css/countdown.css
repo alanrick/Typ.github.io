@@ -1,0 +1,30 @@
+
+
+.counter {
+  min-height: 150px;
+  text-align: center;
+}
+
+.counter h3 {
+  color: #454545;
+
+  font-style: normal;
+  font-variant: normal;
+  font-weight: lighter;
+  letter-spacing: 1px;
+  padding-top: 20px;
+  margin-bottom: 30px;
+}
+
+#countdown {
+  color: #FFFFFF;
+}
+
+#countdown span {
+  color: #151515;
+
+  font-weight: normal;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: center;
+}
